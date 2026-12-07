@@ -1,14 +1,17 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ara's Music station</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Ara's Music Studio</title>
+    <link rel="stylesheet" href="/style.css">
 </head>
+
 <body>
+
     <header>
-        <h1>Ara's Music station</h1>
+        <h1>Ara's Music Studio</h1>
         <p>Where every sound finds its own space.</p>
     </header>
 
@@ -19,28 +22,44 @@
 
             <form id="uploadForm">
                 <label for="song">Choose your song</label>
-                <input type="file" id="song" accept="audio/*" required>
-                <button type="submit">Separate audio</button>
+                <input
+                    type="file"
+                    id="song"
+                    name="song"
+                    accept="audio/*"
+                    required
+                >
+
+                <button type="submit" id="submitButton">
+                    Separate audio
+                </button>
             </form>
 
-            <p id="status">Getting your music station ready...</p>
+            <p id="status"></p>
         </section>
 
         <section id="results" hidden>
             <h2>Your tracks are ready!</h2>
+
             <div class="track">
                 <h3>🎤 Vocals</h3>
                 <audio id="vocals" controls></audio>
-                <a id="downloadVocals" download="vocals.wav">Download vocals</a>
+                <a id="downloadVocals" download="vocals.wav">
+                    Download vocals
+                </a>
             </div>
+
             <div class="track">
                 <h3>🎵 Instrumental</h3>
                 <audio id="instrumental" controls></audio>
-                <a id="downloadInstrumental" download="instrumental.wav">Download instrumental</a>
+                <a id="downloadInstrumental" download="instrumental.wav">
+                    Download instrumental
+                </a>
             </div>
         </section>
     </main>
 
-    <script src="script.js"></script>
+    <script src="/script.js"></script>
 </body>
 </html>
+
